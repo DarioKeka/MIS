@@ -1,17 +1,18 @@
-# exam_schedule
+# Распоред за испити (Exam Schedule)
 
-A new Flutter project.
+Flutter апликација за преглед на закажани испити, статус, преостанато време и детален преглед за секој испит.
 
-## Getting Started
+## Изглед на апликацијата
 
-This project is a starting point for a Flutter application.
+### Главен екран — листа на испити (дел 1)
+![Main Screen 1](screenshots/main_screen_1.jpg)
 
-A few resources to get you started if this is your first Flutter project:
+### Главен екран — листа на испити (дел 2)
+![Main Screen 2](screenshots/main_screen_2.jpg)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Детали за поминат испит
+![Details Screen Past](screenshots/details_screen_past.jpg)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Детали за иден испит
+![Details Screen Future](screenshots/details_screen_future.jpg)
+
